@@ -1,0 +1,18 @@
+# Generated from project.yml: xcodegen generate
+*.xcodeproj/
+
+# Local signing settings, never check in
+Config/Signing.xcconfig
+
+# Notes about one particular network, never check in
+nebula-*-technik.md
+
+# Build output, also the downloaded Nebula
+.build/
+.swiftpm/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+.DS_Store

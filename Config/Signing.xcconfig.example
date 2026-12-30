@@ -1,0 +1,5 @@
+// Copy to Config/Signing.xcconfig and enter your own team ID.
+// Signing.xcconfig is git-ignored, so a team ID never lands in a commit.
+// The bundle ID is set per target in project.yml.
+
+DEVELOPMENT_TEAM = ABCDE12345

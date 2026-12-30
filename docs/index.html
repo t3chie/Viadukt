@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viadukt – your Nebula network in the menu bar</title>
+<meta name="description" content="A Mac app for the open source overlay network Nebula. Connect from the menu bar and see which hosts answer.">
+<style>
+  :root { color-scheme: light dark; --text: #1d1d1f; --soft: #5f5f64; --back: #fff; --card: #f5f5f7; --line: #d9d9de; --link: #0060c7; }
+  @media (prefers-color-scheme: dark) { :root { --text: #f5f5f7; --soft: #a9a9af; --back: #161617; --card: #232326; --line: #3a3a3e; --link: #5eb0ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; color: var(--text); background: var(--back); }
+  main, footer { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header { max-width: 1040px; margin: 0 auto; padding: 72px 20px 32px; }
+  h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 12px; text-wrap: balance; }
+  h2 { font-size: 1.6rem; line-height: 1.2; letter-spacing: -.01em; margin: 72px 0 16px; text-wrap: balance; }
+  h3 { font-size: 1.05rem; margin: 0 0 4px; }
+  p { max-width: 65ch; margin: 0 0 12px; }
+  .lead { font-size: 1.25rem; color: var(--soft); }
+  a { color: var(--link); }
+  figure { margin: 24px 0 0; }
+  img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+  figcaption { color: var(--soft); font-size: .88rem; margin-top: 8px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px; }
+  .grid > div { background: var(--card); border-radius: 12px; padding: 18px; }
+  .grid p { color: var(--soft); font-size: .95rem; margin: 0; }
+  .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; align-items: start; }
+  ol { padding-left: 1.3em; max-width: 65ch; }
+  li { margin-bottom: 8px; }
+  code { font: .9em ui-monospace, Menlo, monospace; background: var(--card); padding: .1em .35em; border-radius: 5px; overflow-wrap: anywhere; }
+  footer { color: var(--soft); font-size: .88rem; margin-top: 80px; padding-top: 20px; padding-bottom: 40px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Viadukt</h1>
+  <p class="lead">Your Nebula network in the menu bar. Connect with a click and see which hosts answer and how the packets get there.</p>
+</header>
+<main>
+  <figure>
+    <img src="../screenshots/en/connection.png" width="760" height="610" alt="Three connected hosts with address and response time, one of them through a relay">
+    <figcaption>The connection. All pictures show an invented network.</figcaption>
+  </figure>
+
+  <h2>What you can do with it</h2>
+  <div class="grid">
+    <div><h3>Connect</h3><p>From the menu bar, the Dock or at login. You approve the helper once, after that there is no password.</p></div>
+    <div><h3>See the path</h3><p>Every host with address and response time, connected directly or through a relay.</p></div>
+    <div><h3>Import a profile</h3><p>Choose the folder with configuration, certificates and key. The key moves to your keychain.</p></div>
+    <div><h3>Names at home</h3><p>Ask a DNS server in the Nebula network, but only for the domains you choose.</p></div>
+    <div><h3>Know what is wrong</h3><p>An expired certificate, a second Nebula or no answer at all: Viadukt says it in plain words.</p></div>
+    <div><h3>Read the log</h3><p>What Nebula reports, with search and a filter for problems.</p></div>
+  </div>
+
+  <h2>In the menu bar, in the Dock or both</h2>
+  <p>The menu shows the state and the hosts. If you open Viadukt while it is running, its window appears, always on a display you can see.</p>
+  <div class="pair">
+    <figure>
+      <img src="../screenshots/en/menu.png" width="400" height="457" loading="lazy" alt="Menu with three hosts and their response times">
+      <figcaption>The menu.</figcaption>
+    </figure>
+    <figure>
+      <img src="../screenshots/en/profile.png" width="760" height="610" loading="lazy" alt="Certificate with expiry date and the DNS settings">
+      <figcaption>Certificate and DNS.</figcaption>
+    </figure>
+  </div>
+
+  <h2>Getting started</h2>
+  <ol>
+    <li>You need macOS 26 and a Nebula profile from whoever runs the network.</li>
+    <li>Drag Viadukt to Applications and open it.</li>
+    <li>Under Profile, choose the folder with <code>config.yml</code>, certificates and key.</li>
+    <li>Click Connect and allow the helper in System Settings › General › Login Items &amp; Extensions.</li>
+  </ol>
+
+  <h2>Your data stays with you</h2>
+  <p>Viadukt has no account, no server and no tracking. The app only talks to the hosts of your own network. The private key is in your keychain and is never written to a file.</p>
+</main>
+<footer>© 2026 nextproject.de · Viadukt is an independent app and uses the open source project <a href="https://github.com/slackhq/nebula">Nebula</a> (MIT license).</footer>
+</body>
+</html>

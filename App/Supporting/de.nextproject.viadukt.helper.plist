@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>de.nextproject.viadukt.helper</string>
+	<key>BundleProgram</key>
+	<string>Contents/MacOS/ViaduktHelper</string>
+	<key>MachServices</key>
+	<dict>
+		<key>de.nextproject.viadukt.helper</key>
+		<true/>
+	</dict>
+	<key>AssociatedBundleIdentifiers</key>
+	<array>
+		<string>de.nextproject.viadukt</string>
+	</array>
+	<!-- Without this macOS slows the job down, and with it everything that goes through the tunnel. -->
+	<key>ProcessType</key>
+	<string>Interactive</string>
+</dict>
+</plist>

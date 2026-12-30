@@ -1,0 +1,1306 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ already uses the address %@. Another Nebula is probably running. Stop it, then connect again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ verwendet die Adresse %2$@ bereits. Wahrscheinlich läuft noch ein anderes Nebula. Beende es und verbinde dich dann erneut."
+          }
+        }
+      }
+    },
+    "%@ cannot be read. Check its permissions in the Finder." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ lässt sich nicht lesen. Prüfe die Zugriffsrechte im Finder."
+          }
+        }
+      }
+    },
+    "%@ is missing. Put it in the folder next to the configuration." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ fehlt. Lege die Datei in den Ordner neben die Konfiguration."
+          }
+        }
+      }
+    },
+    "%@ is not a Nebula certificate." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ist kein Nebula-Zertifikat."
+          }
+        }
+      }
+    },
+    "%@ is not a private key for Nebula." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ist kein privater Schlüssel für Nebula."
+          }
+        }
+      }
+    },
+    "%@, ends soon" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, läuft bald ab"
+          }
+        }
+      }
+    },
+    "%@, expired" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, abgelaufen"
+          }
+        }
+      }
+    },
+    "%lld hosts reachable as %@" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld host reachable as %2$@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld hosts reachable as %2$@"
+                }
+              }
+            }
+          }
+        },
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld Gegenstelle erreichbar als %2$@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld Gegenstellen erreichbar als %2$@"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "A profile is a folder with the configuration config.yml, the certificates ca.crt and host.crt and the key host.key. You get it from whoever runs the network." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Profil ist ein Ordner mit der Konfiguration config.yml, den Zertifikaten ca.crt und host.crt und dem Schlüssel host.key. Du bekommst ihn von der Person, die das Netz betreibt."
+          }
+        }
+      }
+    },
+    "About Viadukt" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über Viadukt"
+          }
+        }
+      }
+    },
+    "Address" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse"
+          }
+        }
+      }
+    },
+    "All Entries" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Einträge"
+          }
+        }
+      }
+    },
+    "Approval Needed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freigabe nötig"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        }
+      }
+    },
+    "Certificate" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zertifikat"
+          }
+        }
+      }
+    },
+    "Changes take effect with the next connection." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Änderungen gelten ab der nächsten Verbindung."
+          }
+        }
+      }
+    },
+    "Choose Folder…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordner wählen …"
+          }
+        }
+      }
+    },
+    "Choose the folder with config.yml, the certificates and the key." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle den Ordner mit config.yml, den Zertifikaten und dem Schlüssel."
+          }
+        }
+      }
+    },
+    "Connect" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinden"
+          }
+        }
+      }
+    },
+    "Connect when Viadukt opens" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beim Öffnen von Viadukt verbinden"
+          }
+        }
+      }
+    },
+    "Connected" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbunden"
+          }
+        }
+      }
+    },
+    "Connecting…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbindet …"
+          }
+        }
+      }
+    },
+    "Connection" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbindung"
+          }
+        }
+      }
+    },
+    "Contains Nebula by Defined Networking, MIT License. Viadukt is an independent app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enthält Nebula von Defined Networking, MIT-Lizenz. Viadukt ist eine unabhängige App."
+          }
+        }
+      }
+    },
+    "Copies the address %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiert die Adresse %@"
+          }
+        }
+      }
+    },
+    "Copy Address" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse kopieren"
+          }
+        }
+      }
+    },
+    "Copy Line" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeile kopieren"
+          }
+        }
+      }
+    },
+    "Copy Log" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Protokoll kopieren"
+          }
+        }
+      }
+    },
+    "Copy My Address" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meine Adresse kopieren"
+          }
+        }
+      }
+    },
+    "DNS" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DNS"
+          }
+        }
+      }
+    },
+    "Details" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einzelheiten"
+          }
+        }
+      }
+    },
+    "Direct, %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direkt, %@"
+          }
+        }
+      }
+    },
+    "Disconnect" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trennen"
+          }
+        }
+      }
+    },
+    "Disconnect when Viadukt quits" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beim Beenden von Viadukt trennen"
+          }
+        }
+      }
+    },
+    "Dismiss" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausblenden"
+          }
+        }
+      }
+    },
+    "Dock" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dock"
+          }
+        }
+      }
+    },
+    "Domains" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Domains"
+          }
+        }
+      }
+    },
+    "Enter a domain." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib eine Domain ein."
+          }
+        }
+      }
+    },
+    "Enter the address of a DNS server." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib die Adresse eines DNS-Servers ein."
+          }
+        }
+      }
+    },
+    "Error" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehler"
+          }
+        }
+      }
+    },
+    "General" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allgemein"
+          }
+        }
+      }
+    },
+    "Groups" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gruppen"
+          }
+        }
+      }
+    },
+    "Helper" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hilfsdienst"
+          }
+        }
+      }
+    },
+    "Hosts" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gegenstellen"
+          }
+        }
+      }
+    },
+    "IP addresses, separated by commas. Example: 10.77.0.53" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IP-Adressen, durch Kommas getrennt. Beispiel: 10.77.0.53"
+          }
+        }
+      }
+    },
+    "If you open Viadukt while it is already running, this window appears." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnest du Viadukt, während es schon läuft, erscheint dieses Fenster."
+          }
+        }
+      }
+    },
+    "Import" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importieren"
+          }
+        }
+      }
+    },
+    "Import Another Profile…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anderes Profil importieren …"
+          }
+        }
+      }
+    },
+    "Import a Nebula profile to get started." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importiere zuerst ein Nebula-Profil."
+          }
+        }
+      }
+    },
+    "Import from %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus %@ importieren"
+          }
+        }
+      }
+    },
+    "Info" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
+          }
+        }
+      }
+    },
+    "Interface" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnittstelle"
+          }
+        }
+      }
+    },
+    "Is set up when you first connect" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird beim ersten Verbinden eingerichtet"
+          }
+        }
+      }
+    },
+    "Issued by" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgestellt von"
+          }
+        }
+      }
+    },
+    "Log" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Protokoll"
+          }
+        }
+      }
+    },
+    "Menu Bar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menüleiste"
+          }
+        }
+      }
+    },
+    "Menu Bar and Dock" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menüleiste und Dock"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "Nebula could not start. Check the profile and the log." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nebula konnte nicht starten. Prüfe das Profil und das Protokoll."
+          }
+        }
+      }
+    },
+    "Nebula creates a network interface and needs administrator rights for that. Viadukt has a small helper for it, so you never have to enter a password when connecting. Turn on Viadukt in System Settings under “Login Items & Extensions”. The connection then starts by itself." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nebula legt eine Netzwerkschnittstelle an und braucht dafür Administratorrechte. Viadukt hat dafür einen kleinen Hilfsdienst, damit du beim Verbinden nie ein Passwort eingeben musst. Schalte Viadukt in den Systemeinstellungen unter „Anmeldeobjekte & Erweiterungen“ ein. Die Verbindung startet danach von selbst."
+          }
+        }
+      }
+    },
+    "Nebula did not start in time. Try again and look at the log if it happens again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nebula ist nicht rechtzeitig gestartet. Versuche es noch einmal und sieh im Protokoll nach, wenn es wieder passiert."
+          }
+        }
+      }
+    },
+    "Nebula does not accept this profile, so nothing was imported. Check the configuration or ask whoever gave it to you." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nebula akzeptiert dieses Profil nicht, deshalb wurde nichts importiert. Prüfe die Konfiguration oder frage nach, wo du sie bekommen hast."
+          }
+        }
+      }
+    },
+    "Nebula looks for the other hosts." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nebula sucht die Gegenstellen."
+          }
+        }
+      }
+    },
+    "Nebula runs, but no other host answers." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nebula läuft, aber keine Gegenstelle antwortet."
+          }
+        }
+      }
+    },
+    "No Answer" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Antwort"
+          }
+        }
+      }
+    },
+    "No Entries" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Einträge"
+          }
+        }
+      }
+    },
+    "No Profile Yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch kein Profil"
+          }
+        }
+      }
+    },
+    "No host answers. Check the internet connection and whether the network you are in blocks UDP." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Gegenstelle antwortet. Prüfe die Internetverbindung und ob das Netz, in dem du bist, UDP sperrt."
+          }
+        }
+      }
+    },
+    "Not Connected" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht verbunden"
+          }
+        }
+      }
+    },
+    "Not Set Up" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht eingerichtet"
+          }
+        }
+      }
+    },
+    "Not valid before %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erst gültig ab %@"
+          }
+        }
+      }
+    },
+    "Only these domains are looked up there, separated by commas. Example: home.example" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur diese Domains werden dort nachgeschlagen, durch Kommas getrennt. Beispiel: home.example"
+          }
+        }
+      }
+    },
+    "Open System Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemeinstellungen öffnen"
+          }
+        }
+      }
+    },
+    "Open at login" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei der Anmeldung öffnen"
+          }
+        }
+      }
+    },
+    "Path unknown" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weg unbekannt"
+          }
+        }
+      }
+    },
+    "Privacy Policy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenschutzerklärung"
+          }
+        }
+      }
+    },
+    "Problem" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Problem"
+          }
+        }
+      }
+    },
+    "Profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil"
+          }
+        }
+      }
+    },
+    "Profile %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil %@"
+          }
+        }
+      }
+    },
+    "Quit Viadukt" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viadukt beenden"
+          }
+        }
+      }
+    },
+    "Ready" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bereit"
+          }
+        }
+      }
+    },
+    "Reconnect" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu verbinden"
+          }
+        }
+      }
+    },
+    "Remove Helper" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hilfsdienst entfernen"
+          }
+        }
+      }
+    },
+    "Remove Helper…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hilfsdienst entfernen …"
+          }
+        }
+      }
+    },
+    "Remove Profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil entfernen"
+          }
+        }
+      }
+    },
+    "Remove Profile…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil entfernen …"
+          }
+        }
+      }
+    },
+    "Remove the helper?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hilfsdienst entfernen?"
+          }
+        }
+      }
+    },
+    "Remove this profile?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Profil entfernen?"
+          }
+        }
+      }
+    },
+    "Running since" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läuft seit"
+          }
+        }
+      }
+    },
+    "Servers" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server"
+          }
+        }
+      }
+    },
+    "Set Up…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einrichten …"
+          }
+        }
+      }
+    },
+    "Settings…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen …"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anzeigen"
+          }
+        }
+      }
+    },
+    "Show Details…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einzelheiten zeigen …"
+          }
+        }
+      }
+    },
+    "Show Viadukt in" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viadukt zeigen in"
+          }
+        }
+      }
+    },
+    "Start and Quit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starten und Beenden"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        }
+      }
+    },
+    "That did not work. The details say why." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das hat nicht geklappt. Der Grund steht in den Einzelheiten."
+          }
+        }
+      }
+    },
+    "The Nebula program in this app is missing or was changed, so it was not started. Install Viadukt again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Nebula-Programm in dieser App fehlt oder wurde verändert und wurde deshalb nicht gestartet. Installiere Viadukt neu."
+          }
+        }
+      }
+    },
+    "The certificate cannot be read. Import the profile again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Zertifikat lässt sich nicht lesen. Importiere das Profil noch einmal."
+          }
+        }
+      }
+    },
+    "The certificate ended on %@. Import a profile with a new one." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Zertifikat ist am %@ abgelaufen. Importiere ein Profil mit einem neuen."
+          }
+        }
+      }
+    },
+    "The configuration and the private key are deleted from Viadukt. The folder you imported them from stays as it is." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfiguration und privater Schlüssel werden aus Viadukt gelöscht. Der Ordner, aus dem du sie importiert hast, bleibt unverändert."
+          }
+        }
+      }
+    },
+    "The connection has ended unexpectedly. Connect again and look at the log if it happens again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Verbindung ist unerwartet abgebrochen. Verbinde dich erneut und sieh im Protokoll nach, wenn es wieder passiert."
+          }
+        }
+      }
+    },
+    "The helper does not answer. Remove it in the settings under General and connect again to set it up anew." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Hilfsdienst antwortet nicht. Entferne ihn in den Einstellungen unter „Allgemein“ und verbinde dich erneut, dann wird er neu eingerichtet."
+          }
+        }
+      }
+    },
+    "The log of Nebula appears here as soon as you connect. It is not saved." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Protokoll von Nebula erscheint hier, sobald du dich verbindest. Es wird nicht gespeichert."
+          }
+        }
+      }
+    },
+    "The private key could not be saved in the keychain, so nothing was imported. Unlock the keychain and try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der private Schlüssel konnte nicht im Schlüsselbund gesichert werden, deshalb wurde nichts importiert. Entsperre den Schlüsselbund und versuche es noch einmal."
+          }
+        }
+      }
+    },
+    "The private key is not in the keychain. Import the profile again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der private Schlüssel ist nicht im Schlüsselbund. Importiere das Profil noch einmal."
+          }
+        }
+      }
+    },
+    "There are several configurations in this folder. Name the right one config.yml." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In diesem Ordner liegen mehrere Konfigurationen. Nenne die richtige config.yml."
+          }
+        }
+      }
+    },
+    "There is no config.yml in this folder. Choose the folder with the configuration, the certificates and the key." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In diesem Ordner liegt keine config.yml. Wähle den Ordner mit der Konfiguration, den Zertifikaten und dem Schlüssel."
+          }
+        }
+      }
+    },
+    "This Mac" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Mac"
+          }
+        }
+      }
+    },
+    "This build of Viadukt is not signed, so the helper does not trust it. Install a signed version." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Fassung von Viadukt ist nicht signiert, deshalb vertraut ihr der Hilfsdienst nicht. Installiere eine signierte Version."
+          }
+        }
+      }
+    },
+    "This ends the connection. The next time you connect, macOS may ask for your approval again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das trennt die Verbindung. Beim nächsten Verbinden fragt macOS eventuell erneut nach deiner Freigabe."
+          }
+        }
+      }
+    },
+    "Through %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über %@"
+          }
+        }
+      }
+    },
+    "Use a DNS server in the Nebula network" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DNS-Server im Nebula-Netz verwenden"
+          }
+        }
+      }
+    },
+    "Valid until" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gültig bis"
+          }
+        }
+      }
+    },
+    "Version %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %@"
+          }
+        }
+      }
+    },
+    "Viadukt Help" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viadukt-Hilfe"
+          }
+        }
+      }
+    },
+    "Viadukt cannot read the section “pki” of the configuration. Write ca, cert and key on a line each, as in the example that comes with Nebula." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viadukt kann den Abschnitt „pki“ der Konfiguration nicht lesen. Schreibe ca, cert und key in je eine Zeile, wie im Beispiel von Nebula."
+          }
+        }
+      }
+    },
+    "Viadukt is not in the Applications folder, and macOS only allows the helper from there. Move the app and open it again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viadukt liegt nicht im Ordner „Programme“, und nur von dort erlaubt macOS den Hilfsdienst. Verschiebe die App und öffne sie erneut."
+          }
+        }
+      }
+    },
+    "Waiting for the first answer…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wartet auf die erste Antwort …"
+          }
+        }
+      }
+    },
+    "Waits for approval in System Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wartet auf die Freigabe in den Systemeinstellungen"
+          }
+        }
+      }
+    },
+    "Warning" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warnung"
+          }
+        }
+      }
+    },
+    "Warnings and Errors" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warnungen und Fehler"
+          }
+        }
+      }
+    },
+    "macOS has to allow the helper once." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS muss den Hilfsdienst einmal erlauben."
+          }
+        }
+      }
+    },
+    "no reply" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "keine Antwort"
+          }
+        }
+      }
+    },
+    "“%@” is not a domain." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ ist keine Domain."
+          }
+        }
+      }
+    },
+    "“%@” is not an IP address." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ ist keine IP-Adresse."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

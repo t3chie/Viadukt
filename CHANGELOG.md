@@ -2,7 +2,7 @@
 
 Visible changes per version. `tools/release.sh --release` turns "Unreleased" into the new version and uses the section as release notes.
 
-## Unreleased
+## 0.1.0 – 2026-12-30
 
 First version.
 

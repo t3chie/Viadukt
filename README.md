@@ -8,7 +8,7 @@ Needs macOS 26, on Apple silicon or Intel, and a Nebula profile from whoever run
 
 ## Getting started
 
-1. Open the disk image and drag **Viadukt** to **Applications**. Open it from there, not from the disk image.
+1. Download the disk image from the [releases](https://github.com/t3chie/Viadukt/releases/latest), open it and drag **Viadukt** to **Applications**. Open it from there, not from the disk image.
 2. Choose **Profile › Choose Folder…** and select the folder with `config.yml`, the certificates and the key. Viadukt finds the usual folders of Homebrew and Nebula by itself.
 3. Click **Connect**. The first time, macOS asks you to allow the helper: turn on Viadukt in **System Settings › General › Login Items & Extensions**. The connection then starts by itself.
 
@@ -78,6 +78,12 @@ TEST_RUNNER_SCREENSHOTS=/path/to/folder xcodebuild test -project Viadukt.xcodepr
   -only-testing:ViaduktTests/Screenshots CODE_SIGNING_ALLOWED=NO -testLanguage en -testRegion US
 ```
 
-## Nebula
+## Questions and problems
 
-Viadukt is an independent app. Nebula is an open source project started at Slack and maintained by Defined Networking, under the [MIT license](https://github.com/slackhq/nebula/blob/master/LICENSE). The license is in the app under `Contents/Resources/Nebula`.
+Open an [issue](https://github.com/t3chie/Viadukt/issues) with the version of Viadukt and macOS. The **Log** page helps most. Take out names and addresses of your network first, and never post your key.
+
+## License
+
+Viadukt is under the [MIT license](LICENSE).
+
+It is an independent app, not made or endorsed by the makers of Nebula. Nebula is an open source project started at Slack and maintained by Defined Networking, under the [MIT license](https://github.com/slackhq/nebula/blob/master/LICENSE). Its license is in the app under `Contents/Resources/Nebula`.

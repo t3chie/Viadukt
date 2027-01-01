@@ -75,6 +75,7 @@ This project follows the owner's rules for all apps: version as `1.2.0r37`, Appl
 
 **Deviations from the common rules**
 
+- The repository is public, under the MIT license. Everything pushed is visible to everyone at once, including the history.
 - No App Sandbox. The app registers a helper with administrator rights and reads profile folders outside its container.
 - Nebula is included as a program, not rebuilt: a VPN protocol of our own would be less safe. It is the unchanged download of its makers with their signature, MIT license.
 - `--build` has the app notarized too, not only `--release`. macOS demands it from apps with a launch daemon.
